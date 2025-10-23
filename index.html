@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="css/tempo.css">
+</head>
+
+<body>
+<form class="tempo">
+    <h1>Previsão do Tempo</h1>
+<div class="cidade">
+<label for="cidade">Escolha uma cidade:</label><br><br>
+<input type="text" id="cidade" placeholder="Cidade"><br><br>
+<button id="buscar">Buscar Previsão</button><br><br>
+</div>
+
+<div id="resultado">
+    
+<input type="text" id="temperatura" placeholder="Temperatura (°C)" readonly><br><br> 
+<img id="imagem" src="img/123-removebg-preview.png" claas="hidden" alt="Ícone do Tempo"><br><br>
+<input type="text" id="condicao" placeholder="Condição" readonly><br><br>
+<input type="text" id="umidade" placeholder="Umidade (%)" readonly><br><br>
+</div>
+</form>
+<script src="js/tempo.js"></script>
+</body>
+
+
+
+</html>

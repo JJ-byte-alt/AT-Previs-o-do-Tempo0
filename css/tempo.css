@@ -1,0 +1,30 @@
+body{
+   background: linear-gradient(black, darkblue);
+    color:white;
+   width: 20px;
+   padding: 250px;
+  
+    
+   
+}
+.tempo{
+    background-color: white;
+    border-radius: 30px;
+    width: 500px;
+    padding: 100px;
+    align-items: center;
+
+}
+input{
+    border-radius: 20px;
+    padding: 10px;
+    width: 200px;
+}
+button{
+    border-radius: 50px;
+    padding: 10px;
+}
+h1{
+    color: black;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
